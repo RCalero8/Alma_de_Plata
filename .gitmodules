@@ -1,0 +1,6 @@
+[submodule "alma_de_plata-Webs"]
+	path = alma_de_plata-Webs
+	url = https://github.com/RCalero8/alma_de_plata-Webs.git
+[submodule "alma_de_plata-api"]
+	path = alma_de_plata-api
+	url = https://github.com/RCalero8/alma_de_plata-api.git
